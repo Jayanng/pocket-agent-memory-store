@@ -1,0 +1,2 @@
+namespace demo-1797434684 token issued redacted
+{"namespace": "demo-1797434684", "key": "goal", "value": {"step": 1, "task": "prove relay"}, "version": 1, "created_at": 1797434752, "updated_at": 1797434752, "expires_at": null}{"namespace": "demo-1797434684", "key": "goal", "value": {"step": 1, "task": "prove relay"}, "version": 1, "created_at": 1797434752, "updated_at": 1797434752, "expires_at": null}{"status": "ok", "service": "agent-memory-store", "live_entries": 1, "time": 1797434754}

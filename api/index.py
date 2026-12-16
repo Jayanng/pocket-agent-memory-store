@@ -91,6 +91,8 @@ class Handler(BaseHTTPRequestHandler):
         finally:
             conn.close()
     def dispatch(self, method, parts, query, conn):
+        if parts == ["v1", "identity"] and method == "GET":
+            return 200, {"service_id": "agent-memory-store-v1", "service": "agent-memory-store"}
         if parts == ["v1", "health"] and method == "GET":
             count = conn.execute("SELECT COUNT(*) c FROM entries WHERE expires_at IS NULL OR expires_at>?", (now(),)).fetchone()["c"]
             return 200, {"status": "ok", "service": "agent-memory-store", "live_entries": count, "time": now()}
@@ -110,11 +112,17 @@ class Handler(BaseHTTPRequestHandler):
             namespace, key = parts[2], "/".join(parts[3:])
             if not KEY_RE.match(key):
                 raise ApiError(400, "invalid_key", "key must be 1-256 safe characters")
-            require_auth(conn, namespace, self.headers.get("Authorization"))
+            body_data = self.read_json() if method in ("PUT", "POST") else {}
+            auth = self.headers.get("Authorization")
+            if not auth and body_data.get("token"):
+                auth = "Bearer " + str(body_data["token"])
+            if not auth and query.get("token"):
+                auth = "Bearer " + query["token"][0]
+            require_auth(conn, namespace, auth)
             conn.execute("DELETE FROM entries WHERE namespace=? AND expires_at IS NOT NULL AND expires_at<=?", (namespace, now()))
             conn.commit()
-            if method == "PUT":
-                data = self.read_json()
+            if method in ("PUT", "POST"):
+                data = body_data
                 if "value" not in data:
                     raise ApiError(400, "missing_value", "value is required, any JSON value")
                 encoded = json.dumps(data["value"], separators=(",", ":"), sort_keys=True)
@@ -152,7 +160,13 @@ class Handler(BaseHTTPRequestHandler):
                 return 200, {"deleted": True, "namespace": namespace, "key": key}
         if len(parts) == 3 and parts[:2] == ["v1", "memory"] and method == "GET":
             namespace = parts[2]
-            require_auth(conn, namespace, self.headers.get("Authorization"))
+            body_data = self.read_json() if method in ("PUT", "POST") else {}
+            auth = self.headers.get("Authorization")
+            if not auth and body_data.get("token"):
+                auth = "Bearer " + str(body_data["token"])
+            if not auth and query.get("token"):
+                auth = "Bearer " + query["token"][0]
+            require_auth(conn, namespace, auth)
             prefix = (query.get("prefix") or [""])[0]
             rows = conn.execute(
                 "SELECT key, version, updated_at, expires_at FROM entries WHERE namespace=? AND key LIKE ? AND (expires_at IS NULL OR expires_at>?) ORDER BY key LIMIT 1000",

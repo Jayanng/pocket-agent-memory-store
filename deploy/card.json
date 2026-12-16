@@ -1,0 +1,41 @@
+{
+    "access": "public",
+    "apis": [
+        "agent-memory-store-api"
+    ],
+    "description": "Persistent key-value memory for AI agents: isolated namespaces, bearer token auth, TTL expiry, versioned writes with conflict guards.",
+    "results": "stateful",
+    "rpc_types": [
+        {
+            "backend_hint": "Agent Memory Store HTTP server; mount at /",
+            "intent": "expected",
+            "notes": "GET /v1/health, POST /v1/namespaces, PUT/GET/DELETE /v1/memory/{namespace}/{key} with JSON bodies. Every response is a JSON object.",
+            "type": "REST"
+        }
+    ],
+    "schema": "pocket-service-card/v1",
+    "serving": {
+        "backend": "Python standard library HTTP server, app.py in the service repo, public HTTPS endpoint https://pocket-agent-memory-store.vercel.app",
+        "healthcheck": [
+            {
+                "expect": {
+                    "json_path": "$.status",
+                    "matches": "^ok$"
+                },
+                "notes": "Readiness probe.",
+                "request": {
+                    "method": "GET",
+                    "path": "/v1/health"
+                },
+                "rpc_type": "REST"
+            }
+        ],
+        "implementations": [
+            "agent-memory-store >= 1.0.0"
+        ],
+        "min_disk_gb": 1,
+        "min_ram_gb": 1,
+        "notes": "Gateway operators: configure as type passthrough with rpc_types [\"rest\"]."
+    },
+    "updated": "2026-12-16"
+}
