@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: pocket-agent-memory-relayminer
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/host/Dockerfile
+    dockerContext: ./deploy/host
+    healthCheckPath: /v1/health
+    envVars:
+      - key: SUPPLIER_PRIVATE_KEY
+        sync: false
