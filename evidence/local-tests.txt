@@ -1,0 +1,7 @@
+test_full_lifecycle (test_app.MemoryStoreTest.test_full_lifecycle) ... ok
+test_validation_and_health (test_app.MemoryStoreTest.test_validation_and_health) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.562s
+
+OK
