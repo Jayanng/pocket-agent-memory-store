@@ -13,3 +13,18 @@ health (200, status ok, live_entries 2)
 RelayMiner metrics success count 15 after round trip.
 Waking schedule checks the endpoint every 10 minutes and restores
 tunnel, RelayMiner and SAGE through the supervisor when needed.
+
+Endpoint refresh, Dec 16, 2026, Beta TestNet.
+Supplier endpoint: https://gasvd-2600-1f14-34cf-7b47-3bd--a8.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: ECDA363B066942FA00B7DA0EB84001A8D44ADC2694E44C0FCC402D09BA684224
+Committed height 912061, code 0, gas used 161344, activation height 912081.
+Stake unchanged 59500001000upokt, verified by on-chain query.
+SAGE session 29cd2de2772f41fe0286809ad2c21ec89a7d4ace9da145aeed521c89187bb5ac,
+blocks 912081 to 912100, supplier_count 1.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797452409 token redacted
+write (201, version 1, value task prove relay step 1)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 1)
+RelayMiner metrics success count 20 after round trip.
