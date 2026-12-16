@@ -57,3 +57,18 @@ write (201, version 1, value task prove relay step 1)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 1)
 RelayMiner metrics success count 30 after round trip.
+
+Endpoint refresh, Dec 16, 2026, Beta TestNet.
+Supplier endpoint: https://fyprx-2600-1f14-34cf-7b47-3bd--a8.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 978F565026DC789A9724EA07E8BC987B59EA359F2C674C6FDF6658E860E6BD66
+Committed height 912396, code 0, gas used 161884, activation height 912401.
+Stake unchanged 59500001000upokt, verified by on-chain query.
+SAGE session 8dd248c44b7ad203150fa2c118433f501b81a8bbc800b92d2835849908cf797e,
+blocks 912401 to 912420, supplier_count 1.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797462141 token redacted
+write (201, version 1, value task prove relay step 1)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 1)
+RelayMiner metrics success count 35 after round trip.
