@@ -6,5 +6,5 @@ default_rev_share_percent:
 services:
   - service_id: agent-memory-store-v1
     endpoints:
-      - publicly_exposed_url: http://127.0.0.1:18080
+      - publicly_exposed_url: https://jwjji-54-201-33-141.run.pinggy-free.link
         rpc_type: REST

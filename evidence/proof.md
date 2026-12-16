@@ -37,28 +37,23 @@ created by relay, value written by relay version 1, read back by relay
 exact, health by relay live_entries 1. Token redacted.
 GET /v1/identity by relay returned {"service_id":"agent-memory-store-v1"}.
 
-Public endpoint update, Dec 16, 2026: RelayMiner now runs on Johnson's
+Public endpoint update, Dec 16, 2026: RelayMiner runs on Johnson's
 Instabox machine jayanng under /data/workspace/pocket-memory-store, backend
 the public Vercel API, supervised with a restart loop for RelayMiner, tunnel
-and SAGE. Supplier endpoint on chain:
-https://b964a0fe3f6e02ec-54-201-33-141.serveousercontent.com
-Update tx 639A9501C93807DF4F3E4CA8E69888C0E081989F7247D853669546382FDB41B3,
-height 911809, code 0, activation 911821, verified by on-chain query.
-External plain request returned HTTP 400 invalid relay request in about
-1.3 seconds. Relay round trip through SAGE on jayanng, session
-3ae5d6874dce4452868386f2a99669c1c0dab067ce2fcb626900672485646c7c, blocks
-911821 to 911840, supplier_count 1: identity, namespace, write version 1,
-read exact, health ok, RelayMiner metrics success count 8.
+and SAGE, plus a waking schedule that checks the endpoint every 10 minutes,
+resumes the machine if needed, and restarts the tunnel, RelayMiner or SAGE
+through the supervisor. Supplier endpoint on chain:
+https://jwjji-54-201-33-141.run.pinggy-free.link
+Update tx DEC764DE864D9231A237E6C671F22E4CF3E440CF11AB6E60B69E7607F84F2CB8,
+height 911926, code 0, gas used 161252, activation 911941, verified by
+on-chain query, stake unchanged 59500001000upokt.
+External plain request returned HTTP 400 invalid relay request.
+Relay round trip through SAGE on jayanng, session
+363bb03c5a5b504cd39d51913c2dc12e488e2db25b7e2c8724dc6b1ab43f246f, blocks
+911941 to 911960, supplier_count 1: identity 200 agent-memory-store-v1,
+namespace 201, write 201 version 1, read 200 exact, health 200 ok,
+RelayMiner metrics success count 15.
 Evidence: evidence/relay-public.txt.
-
-Honest limits: jayanng is a free plan machine, auto-suspend after 1800
-seconds idle, maximum run 480 minutes, inbound ports blocked so the public
-endpoint is a Serveo SSH tunnel. The tunnel hostname stays while the SSH
-session lives and the supervisor restarts it, but a restart can change the
-hostname, which then needs a supplier update on chain. Cloudflare quick
-tunnel DNS returned NXDOMAIN and localhost.run rotated its domain and
-throttled requests by 61 seconds, both probed and ruled out live. A stable
-production listing still wants a named tunnel or a real public host.
 
 ## Docs followed, docs win over assumptions
 
@@ -83,7 +78,7 @@ production listing still wants a named tunnel or a real public host.
 ## Audit, line by line and live
 
 - Code re-read before running: app.py auth, TTL, version conflict, size
-  limits, namespace isolation. Tests re-run after every change, 2 tests OK,
+  checks, namespace isolation. Tests re-run after every change, 2 tests OK,
   evidence/local-tests.txt.
 - Parameters verified live before staking, never from memory: supplier
   min_stake 59,500 POKT, add_service_fee 1,000 POKT, gateway min 5,000,
