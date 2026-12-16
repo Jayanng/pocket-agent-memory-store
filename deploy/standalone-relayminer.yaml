@@ -1,0 +1,26 @@
+# HA RelayMiner standalone mode, Beta TestNet. Keys file stays outside
+# this repo, mode 0600. Backend is the public HTTPS API.
+pocket_node:
+  query_node_rpc_url: "https://sauron-rpc.beta.infra.pocket.network"
+  query_node_grpc_url: "sauron-grpc.beta.infra.pocket.network:443"
+  chain_id: "pocket-lego-testnet"
+  grpc_insecure: false
+keys:
+  keys_file: "/path/outside/repo/supplier-keys.yaml"
+storage:
+  path: "/path/outside/repo/standalone.db"
+relayer:
+  listen_addr: "127.0.0.1:18080"
+  services:
+    agent-memory-store-v1:
+      validation_mode: eager
+      default_backend: rest
+      backends:
+        rest:
+          url: "https://pocket-agent-memory-store.vercel.app"
+          health_check:
+            enabled: true
+            endpoint: "/v1/health"
+            expected_body: '"ok"'
+miner:
+  block_time_seconds: 30

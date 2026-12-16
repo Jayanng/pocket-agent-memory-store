@@ -1,5 +1,0 @@
-# Sanitized template. Real keys live in environment variables only.
-service_id: agent-memory-store-v1
-backend_url: https://REPLACE_WITH_PUBLIC_HTTPS_ENDPOINT
-network: beta
-supplier_key_env: SUPPLIER_KEY

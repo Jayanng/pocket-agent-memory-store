@@ -29,6 +29,19 @@ against two runs overwriting each other. Values up to 64 KB, TTL up to
 
 Standard library only, SQLite storage, no dependencies to install.
 
+## Live on Pocket Beta TestNet
+
+- Service ID: agent-memory-store-v1, 500 compute units per relay
+- Owner and supplier operator: pokt1l3kvcux5whn6kyr4cye0u3xh0n8kdjgzzc3t24
+- Registration tx: AED76655245F8078F13262FD98CC4759D1100D72A6693477E3030A47B0917F07, height 911509, code 0
+- Supplier stake tx: FD7A6F60285343D463A8D0E63DB561FE69B7F571E1F497BD45CBAAEE8095BEE9, 59,500 test POKT
+- Public HTTPS API: https://pocket-agent-memory-store.vercel.app
+- Explorer: https://explorer.pocket.network/services
+- Proof: evidence/proof.md
+
+Tokens can also travel in the JSON body as "token", because gateways do
+not forward caller headers. GET /v1/identity returns the service ID.
+
 ## Deploy on Pocket, Beta TestNet
 
 1. Deploy this API to a public HTTPS endpoint, see deploy/.

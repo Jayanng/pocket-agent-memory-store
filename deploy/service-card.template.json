@@ -1,7 +1,0 @@
-{
-  "id": "agent-memory-store-v1",
-  "name": "Agent Memory Store",
-  "description": "Persistent key-value memory for AI agents: isolated namespaces, token auth, TTL expiry, versioned writes.",
-  "owner": "REPLACE_WITH_BETA_ACCOUNT_ADDRESS",
-  "compute_units_per_relay": 500
-}

@@ -1,0 +1,10 @@
+owner_address: pokt1l3kvcux5whn6kyr4cye0u3xh0n8kdjgzzc3t24
+operator_address: pokt1l3kvcux5whn6kyr4cye0u3xh0n8kdjgzzc3t24
+stake_amount: 59500000000upokt
+default_rev_share_percent:
+  pokt1l3kvcux5whn6kyr4cye0u3xh0n8kdjgzzc3t24: 100
+services:
+  - service_id: agent-memory-store-v1
+    endpoints:
+      - publicly_exposed_url: http://127.0.0.1:18080
+        rpc_type: REST
