@@ -1,0 +1,4 @@
+relay namespace relay-1797436116 token issued redacted 2026-12-16T15:48:36Z
+{"namespace": "relay-1797436116", "key": "goal", "value": {"step": 1, "task": "prove relay"}, "version": 1, "created_at": 1797436116, "updated_at": 1797436116, "expires_at": null}
+{"namespace": "relay-1797436116", "key": "goal", "value": {"step": 1, "task": "prove relay"}, "version": 1, "created_at": 1797436116, "updated_at": 1797436116, "expires_at": null}
+{"status": "ok", "service": "agent-memory-store", "live_entries": 1, "time": 1797436116}
