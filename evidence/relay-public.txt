@@ -530,6 +530,6 @@ health (200, status ok, live_entries 46)
 
 ## Endpoint refresh 2026-12-17
 
-- Supplier endpoint: https://nxogu-2a04-4e41-0-54b8--79a0-54b8.run.pinggy-free.link
-- Endpoint update tx: 33ECF607AF851546CD92BCA170459EDD35BA01210A24B37DE6499F55830C57E0, height 914603, activation 914621
+- Supplier endpoint: https://cxvhe-2a04-4e41-0-7b97--6850-fb97.run.pinggy-free.link
+- Endpoint update tx: FA3AFBE0A0D5872363F8118B52F944DB1ABD11A8DC307A440B3A64677D4551B4, height 914687, activation 914701
 - Relay round trip exact through SAGE: identity 200, namespace 201, write 201, read 200 exact, health 200.
