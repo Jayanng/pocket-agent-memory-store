@@ -131,3 +131,17 @@ namespace 201 relay-1797471925 token redacted
 write (201, version 1, value task prove relay step 1)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 7)
+
+Endpoint refresh, Dec 17, 2026, Beta TestNet.
+Supplier endpoint: https://koumu-2606-54c1-1-15c--58d-4b.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 6B2F24FA306A39A82EB3615F68D2528E0D6A4B1A5C5C2E6D05EA68EF6DABD4D5
+Committed height 912791, code 0, gas used 161760, activation height 912801.
+Stake unchanged 59500001000upokt, verified by on-chain query.
+SAGE session 4c25668ecd3d8320b7bcf1a92765cc3ad8ad181aa5d9d9c82e05980840d92fda,
+blocks 912801 to 912820, supplier_count 1.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797474302 token redacted
+write (201, version 1, value task prove relay step 1)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 8)
