@@ -546,3 +546,9 @@ Evidence: evidence/relay-public.txt.
   mode 0600, mnemonics never printed or written, tokens redacted in evidence.
 - Git identity checked before every commit: Jayanng,
   johnenyenihi2017@gmail.com. No other GitHub account used.
+
+## Endpoint refresh 2026-12-17
+
+- Supplier endpoint: https://swxce-2a04-4e41-8-6737--dafd-6737.run.pinggy-free.link
+- Endpoint update tx: 610744B424148BC1AAC3137BB7DA08AFA51D13AEC6661293B090F2306E5E344F, height 914193, activation 914201
+- Relay round trip exact through SAGE: identity 200 agent-memory-store-v1, namespace 201, write 201, read 200 exact, health 200.
