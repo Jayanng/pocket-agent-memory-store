@@ -599,3 +599,14 @@ namespace 201 relay-1797546066 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 81)
+
+Endpoint refresh, Dec 17, 2026, Beta TestNet.
+Supplier endpoint: https://amtpn-104-29-196-211.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 1B399628D7EAB8E6B7943E62BA5D0EA8AB7F2C48DAFC3008A86F2D1A10502F3A
+Committed height 915176, code 0, activation height 915181.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
