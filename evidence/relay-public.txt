@@ -453,3 +453,17 @@ namespace 201 relay-1797513900 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 44)
+
+Endpoint refresh, Dec 17, 2026, Beta TestNet.
+Supplier endpoint: https://kasse-2a04-4e41-4c-7fc--11e2-7fc.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: C2E4E7F3CF644139D4EA9A4AF16DD6FD712CA0758E054EF2A5E681AB3542074E
+Committed height 914131, code 0, gas used 204434, activation height 914141.
+Stake unchanged 59500001000upokt, verified by on-chain query.
+SAGE session 4a70149f6e387fc90a8c40bad401ece5027b5399d922c5fb5117b9d558637e7e,
+blocks 914141 to 914160, supplier_count 1.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797515097 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 46)
