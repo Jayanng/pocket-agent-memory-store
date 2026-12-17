@@ -621,3 +621,15 @@ namespace 201 relay-1797547923 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 85)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://zfnsa-2606-54c1-1-516--57f-a2.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: AE76150EF081BB7C80D8A98C32610C398EA1958E537DE1DD282AC3902D35D7AF
+Committed height 915257, code 0, gas used 161760, activation height 915261.
+Stake 59500000998upokt, verified by on-chain query.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797549302 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 87)
