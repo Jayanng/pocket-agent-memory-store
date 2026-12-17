@@ -299,3 +299,17 @@ namespace 201 token redacted
 write (201, version 1)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 17, 2026, Beta TestNet.
+Supplier endpoint: https://tqiip-2a04-4e41-4-3a98--52c5-ba98.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 94A3959DB7D2C28E6C44E3BCBB791D22F7B42F61A024BEF7B193991BDBCCCE95
+Committed height 913362, code 0, gas used 161920, activation height 913381.
+Stake unchanged 59500001000upokt, verified by on-chain query.
+SAGE session 231f9c49b13e8599656e39a87649b36d2ac16a3c4720c8ad3b03537eb55ff894,
+blocks 913381 to 913400, supplier_count 1.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797491919 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 27)
