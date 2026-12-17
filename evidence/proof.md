@@ -475,6 +475,20 @@ namespace relay-1797512722 created 201, write 201 version 1, read 200
 exact, health 200 ok.
 Evidence: evidence/relay-public.txt.
 
+Endpoint refresh, Dec 17, 2026: the tunnel hostname changed and the
+supplier endpoint on chain was updated services-only, same stake
+59500001000upokt, to:
+https://oxclh-87-81-228-124.run.pinggy-free.link
+Update tx B0602446F85ED00C356B9FE93BFE14A2EC9584AFD7F0C88266BBEFDEF19A4B64,
+height 914092, code 0, gas used 204306, activation 914101, verified by
+on-chain query. External plain request returned HTTP 400 invalid relay
+request. Relay round trip through SAGE, session
+cf404ff3da0a6c11d0dc904f9eef8416a6080f1181eed0e1a94da66fc1cf7bb1, blocks
+914101 to 914120, supplier_count 1: identity 200 agent-memory-store-v1,
+namespace relay-1797513900 created 201, write 201 version 1, read 200
+exact, health 200 ok.
+Evidence: evidence/relay-public.txt.
+
 ## Docs followed, docs win over assumptions
 
 - https://docs.pocket.network/services/ governed what a service is,
