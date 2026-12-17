@@ -38,7 +38,7 @@ Standard library only, SQLite storage, no dependencies to install.
 - Public HTTPS API: https://pocket-agent-memory-store.vercel.app
 - Explorer: https://explorer.pocket.network/services
 - Supplier endpoint: https://zjwif-2a04-4e41-24-166f--d78a-966f.run.pinggy-free.link
-- Endpoint update tx: 621F7D9418179CEC98A37D97215EFADD1E9663B51D17691423A89A1063CA431D, height 913224, activation 913241
+- Endpoint update tx: DA49454ADBCEFBAB8E55B17990CE9F89B108B71481ACA08219A5E7D7269B3948, height 913244, activation 913261
 - Proof: evidence/proof.md
 
 Tokens can also travel in the JSON body as "token", because gateways do
