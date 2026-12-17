@@ -257,3 +257,17 @@ namespace 201 relay-1797485266 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 21)
+
+Endpoint refresh, Dec 17, 2026, Beta TestNet.
+Supplier endpoint: https://ivjux-2a04-4e41-4c-65b6--853a-e5b6.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 9EC0250D2A6358C1013B21400FAEFFF243C918D657B321E88CC3070015101E53
+Committed height 913184, code 0, gas used 204700, activation height 913201.
+Stake unchanged 59500001000upokt, verified by on-chain query.
+SAGE session 1e1cce65fc43548de0ee8af342c60d084322cced29696e81e4237f5e84707da1,
+blocks 913201 to 913220, supplier_count 1.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797486476 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 23)
