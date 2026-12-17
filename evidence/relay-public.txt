@@ -479,3 +479,9 @@ health (200, status ok, live_entries 46)
 - Supplier endpoint: https://lyusi-2606-54c1-1-eff--50c-36.run.pinggy-free.link
 - Endpoint update tx: 5895E1EC3C3E20A178DCB1223593F3FBA45D8A5C9D0A536BD4056371C2553BF8, height 914231, activation 914241
 - Relay round trip exact through SAGE: identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+## Endpoint refresh 2026-12-17
+
+- Supplier endpoint: https://pylpw-2a04-4e41-2c-74dd--cb83-74dd.run.pinggy-free.link
+- Endpoint update tx: 377067D421FF9DBA0BE3F44A08782CC58412BDA46F75E6B9C52DB3CB09D4B098, height 914269, activation 914281
+- Relay round trip exact through SAGE: identity 200, namespace 201, write 201, read 200 exact, health 200.
