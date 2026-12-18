@@ -803,3 +803,14 @@ namespace 201 relay-1797576529 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://nmhxq-87-81-224-83.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 9DF3D7576C4622FEFEB3914993159027EFDA72205F0C1B13A9472B339D632AEC
+Committed height 916280, code 0, gas used 160704, activation height 916281.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797580262 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
