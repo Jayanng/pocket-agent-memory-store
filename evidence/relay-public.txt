@@ -935,3 +935,14 @@ namespace 201 relay-1797596575 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://esqlo-2a04-4e41-0-3119--6ae4-b119.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 2F7976038455524369D5A11952DCA1E3463FE16F0EC65DEF4A5D67ADF587EF64
+Committed height 916853, code 0, gas used 205164, activation height 916861.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797597798 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
