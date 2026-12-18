@@ -1287,3 +1287,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://nyclg-2a04-4e41-4-4153--e3bd-c153.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 9FD8A03F1A2EF1BDE292C1741159166147C2BE0FB601B71F66408F207B9F3DDE
+Committed height 918136, code 0, activation height 918141.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
