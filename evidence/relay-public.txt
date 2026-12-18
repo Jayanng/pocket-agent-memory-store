@@ -1056,3 +1056,14 @@ namespace 201 relay-1797610583 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://mhodf-87-81-233-32.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: F8221FB1875809F2FA31CE95FD2B592F0D54D20B68D06C503BF2B01CD9A3B73E
+Committed height 917307, code 0, gas used 204518, activation height 917321.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797611826 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
