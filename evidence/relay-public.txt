@@ -1023,3 +1023,14 @@ namespace 201 relay-1797606746 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://bxvls-104-29-197-140.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 162EEA4E5A3744D9024BF77B4544545CDF5DE08694175369D28FBEFBFEEEEB34
+Committed height 917188, code 0, gas used 161360, activation height 917201.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797608185 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
