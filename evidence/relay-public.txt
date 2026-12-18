@@ -869,3 +869,14 @@ namespace 201 relay-1797585630 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://mngqw-104-29-197-140.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 7F74E59F47253713DD3A3E7AA41E55E6F140061F0322DA9EA2EEA9B1ABFE73BD
+Committed height 916478, code 0, gas used 203914, activation height 916481.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797586254 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
