@@ -1221,3 +1221,25 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://xuxfl-2606-54c1-1-9ba--62-103.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 3FA7043EA54C24BF1DA69C5E9F59015D5590690674FEF70C4971D93AAEB445F4
+Committed height 917940, code 0, activation height 917941.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://vfkoq-2a04-4e41-20-4782--d0b1-4782.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 1837BB469AF399A2D1EFFF6FC3FFD3C3C0A1A7248222C9C974B768515B45CDB0
+Committed height 917950, code 0, gas used 205090, activation height 917961.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
