@@ -1045,3 +1045,14 @@ namespace 201 relay-1797609372 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 18, 2026, Beta TestNet.
+Supplier endpoint: https://cipia-2a04-4e41-4-ff5--3199-8ff5.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 80E89C0323655437E6E8078E9041484A0B18D13C15E0CF876E6733174FCD2425
+Committed height 917267, code 0, gas used 204650, activation height 917281.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797610583 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
