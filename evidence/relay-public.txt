@@ -1893,3 +1893,15 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://jceno-104-29-193-195.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: F8C96CD8A5D1F27DFAC7559AC7A2926AE7E4F28AFEFADF2521B64E1B63A91EA2
+Committed height 920738, code 0, gas used 161391, activation height 920741.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
