@@ -1905,3 +1905,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://xiomp-104-29-193-196.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: D33568E6C5A0D3C6B084E291C06533D6CE591F90F215015725328DAA68C337E6
+Committed height 920778, code 0, gas used 160887, activation height 920781.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
