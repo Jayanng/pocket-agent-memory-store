@@ -1772,3 +1772,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://qaunu-87-81-228-37.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 5458BCB5DD42DBD64EA77AB52E05D44048D2635B9ED7C148A30B320A1A6060F9
+Committed height 920246, code 0, gas used 204045, activation height 920261.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
