@@ -1827,3 +1827,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://ezohr-87-81-232-116.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: E86C963D5E0A6D6C57A15F24A6A3699704F153CA59B42503DDD2C45AD6EC77E6
+Committed height 920482, code 0, gas used 161351, activation height 920501.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
