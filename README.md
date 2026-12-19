@@ -37,7 +37,7 @@ Standard library only, SQLite storage, no dependencies to install.
 - Supplier stake tx: FD7A6F60285343D463A8D0E63DB561FE69B7F571E1F497BD45CBAAEE8095BEE9, 59,500 test POKT
 - Public HTTPS API: https://pocket-agent-memory-store.vercel.app
 - Explorer: https://explorer.pocket.network/services
-- Supplier endpoint: https://skhgc-2a04-4e41-50-3ea4--feea-3ea4.run.pinggy-free.link
+- Supplier endpoint: https://zshxr-2a04-4e41-14-136--3cb6-136.run.pinggy-free.link
 - Endpoint update tx: 339566828F1AA4EDC1FCF7996232B3D4C7C869CBE3046A7D8C9C0CD3750FE245, height 919277, activation 919281
 - Proof: evidence/proof.md
 
