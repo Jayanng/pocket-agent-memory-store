@@ -1816,3 +1816,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://allur-2a04-4e41-14-7c6e--1a8-7c6e.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: F3ADABE7DC8594DE082FC6C29B00F9B91202707308150F627683C0B191E19FD3
+Committed height 920384, code 0, gas used 204547, activation height 920401.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
