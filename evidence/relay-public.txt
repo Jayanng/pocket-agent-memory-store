@@ -1519,3 +1519,14 @@ namespace 201 relay-1797670197 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 236)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://kepbv-2a04-4e41-8-32fc--4900-32fc.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 004D21ED9A9E06CB08D18E0596AA2482C5E14A7EA4DC8C43117741202B456CD2
+Committed height 919258, code 0, gas used 205081, activation height 919261.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797670842 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 238)
