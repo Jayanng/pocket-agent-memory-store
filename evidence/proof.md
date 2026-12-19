@@ -1278,3 +1278,9 @@ Evidence: evidence/relay-public.txt.
 - Supplier endpoint: https://axznp-104-29-193-195.run.pinggy-free.link
 - Endpoint update tx: 001C93F6FFC7D5D6F1D3C26052477D75ECAE24AE62F43196431BFCAF27D512FA, height 920659, activation 920661
 - Relay round trip exact through SAGE: identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+## Endpoint refresh 2026-12-19
+
+- Supplier endpoint: https://jzlhv-2a04-4e41-4-19d8--77fc-19d8.run.pinggy-free.link
+- Endpoint update tx: 9C365EE26B46CB10E08545B63E4D695B5E5DF2CB40117DE82BA6BB21900D61DF, height 920699, activation 920701
+- Relay round trip exact through SAGE: identity 200, namespace 201, write 201, read 200 exact, health 200.
