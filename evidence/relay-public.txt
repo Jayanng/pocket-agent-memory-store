@@ -1486,3 +1486,14 @@ namespace 201 relay-1797661701 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok, live_entries 232)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://fsczb-2a04-4e41-28-4650--40cd-4650.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 7EF6FC6B2FFEF4BDA78BF168D639DECDD3B73192EF669D1CF7CE789D8114F953
+Committed height 919080, code 0, gas used 162027, activation height 919081.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797665404 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 233)
