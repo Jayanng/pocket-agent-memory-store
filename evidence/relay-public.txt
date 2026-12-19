@@ -1717,3 +1717,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://ejity-2606-54c1-1-eff--50d-72.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: BCA289A83919D41AB4E1749D18DEDF6D1ABBBE6605C834FAD989841B22F068E7
+Committed height 920050, code 0, gas used 203913, activation height 920061.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
