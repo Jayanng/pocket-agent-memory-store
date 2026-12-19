@@ -1960,3 +1960,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 20, 2026, Beta TestNet.
+Supplier endpoint: https://mippa-87-81-231-4.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: A28840794BA5CE63DB8490A4CC2B0EEDA00E71CD888D4CA072D35474D898E595
+Committed height 920974, code 0, gas used 203789, activation height 920981.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
