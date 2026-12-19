@@ -1364,3 +1364,15 @@ namespace 201 relay-1797646473 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 19, 2026, Beta TestNet.
+Supplier endpoint: https://qulri-2606-54c1-1-eff--15e-109.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 4FE3F26596D768030F92BF9E33CA0F8390E70EED7DEB54C2BAE1C2CE76EAEFC0
+Committed height 918490, code 0, gas used 204817, activation height 918501.
+Stake 59500000993upokt, verified by on-chain query.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 relay-1797647721 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok, live_entries 212)
