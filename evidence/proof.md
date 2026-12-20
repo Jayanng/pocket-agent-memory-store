@@ -1556,3 +1556,9 @@ Evidence: evidence/relay-public.txt.
 - Supplier endpoint: https://jerod-2606-54c1-1-15c--b-2d9.run.pinggy-free.link
 - Endpoint update tx: A8740593060669F597E5AEDE307ED4954D00CB327300BE0895BE8A8A59CEDD97, height 922808, activation 922821
 - Relay round trip exact through SAGE: identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+## Endpoint refresh 2026-12-20
+
+- Supplier endpoint: https://ienwd-2606-54c1-1-516--48c-43.run.pinggy-free.link
+- Endpoint update tx: 9EFDA770F16F56E44EB92D20AB10BB1D036773778209B491A3C392C0F177D6C7, height 922830, activation 922841
+- Relay round trip exact through SAGE: identity 200, namespace 201, write 201, read 200 exact, health 200.
