@@ -2070,3 +2070,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 20, 2026, Beta TestNet.
+Supplier endpoint: https://acrqi-2a04-4e41-c-37bc--26e4-37bc.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: EC803D7A493D1880569A95B04EE23F5F6ADD511DE9E1C8A81B8E49F1A693A923
+Committed height 921567, code 0, gas used 204721, activation height 921581.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
