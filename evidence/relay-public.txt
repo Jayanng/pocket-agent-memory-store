@@ -1982,3 +1982,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 20, 2026, Beta TestNet.
+Supplier endpoint: https://fuybi-104-29-193-196.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: E7B51611D9D2A00093665837FB967707967E16547C342B12B7D8274F59FC2E98
+Committed height 921053, code 0, gas used 203915, activation height 921061.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
