@@ -2323,3 +2323,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 20, 2026, Beta TestNet.
+Supplier endpoint: https://betmm-87-81-232-125.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: BE26C3E156200689421A71CA41923335D9F07783236458BE0A9AD705E083383B
+Committed height 922612, code 0, gas used 203545, activation height 922621.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
