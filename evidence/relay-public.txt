@@ -2499,3 +2499,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 20, 2026, Beta TestNet.
+Supplier endpoint: https://odmim-2a04-4e41-4-7a38--cadb-fa38.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: C6F94005F995ACE10042B46B3629917384ACE640A231722A00D7D66BB77898C2
+Committed height 923598, code 0, activation height 923601.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
