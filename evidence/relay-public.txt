@@ -2609,3 +2609,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://mngyu-2a04-4e41-14-6d8b--ae08-6d8b.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 2CDD8D8CB94152C159D92CFEB256F3F6C202ABDA5F3BA76AADB16B620BEF2C91
+Committed height 924307, code 0, gas used 205121, activation height 924321.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
