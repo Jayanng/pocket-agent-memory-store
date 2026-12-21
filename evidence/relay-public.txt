@@ -2730,3 +2730,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://osega-2a04-4e41-0-1044--f191-1044.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 18CB1C92740BDD9B36FB606585830614B2FFFEA6E8A6B65C67BEA9B147FFEC99
+Committed height 925017, code 0, gas used 161843, activation height 925021.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
