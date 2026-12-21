@@ -2642,3 +2642,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://rovlc-87-81-226-28.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: F68B8564884ED9D01FDE33D70B33ADCCFC98E7BC0660CBE0DF174EB7EEE27F03
+Committed height 924485, code 0, gas used 161131, activation height 924501.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
