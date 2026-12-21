@@ -3049,3 +3049,10 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://jmkhn-2a04-4e41-50-901--9821-8901.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 746EBA0E37DA903C6BF3A321DB976889F1434675F25EEBF42020711A444F322B
+Committed height 926459, code 0, gas used 161951, activation height 926461.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
