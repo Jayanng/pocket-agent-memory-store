@@ -2554,3 +2554,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://xyufi-87-81-230-40.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 9E4A1E094BA41B0B84B7EF43033A9309DBCC95442F82D491854654A2E360798A
+Committed height 923952, code 0, gas used 204081, activation height 923961.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
