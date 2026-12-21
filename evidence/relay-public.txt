@@ -3056,3 +3056,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: 746EBA0E37DA903C6BF3A321DB976889F1434675F25EEBF42020711A444F322B
 Committed height 926459, code 0, gas used 161951, activation height 926461.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://gvmkt-87-81-232-67.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 4BF407C03A61D493949359EA609A16BE64C8990A6762EC9DF38245CD061E8E86
+Committed height 926497, code 0, activation height 926501.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
