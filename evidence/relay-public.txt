@@ -2829,3 +2829,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://iqdua-2a04-4e41-c-122e--174-922e.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 36618FC4343BE4F441565F7846A908DF7C9FBEA3DCD112EC55C7C28E8AC6D5E4
+Committed height 925452, code 0, gas used 204105, activation height 925461.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
