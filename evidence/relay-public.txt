@@ -2862,3 +2862,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://iskof-104-29-197-140.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 5DE1F231660982BF8895B7DA4B34749D410F6CC3838EAA1226CE6A8EA163969A
+Committed height 925629, code 0, gas used 204665, activation height 925641.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
