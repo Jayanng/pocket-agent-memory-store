@@ -2543,3 +2543,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://vjcdr-87-81-230-121.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 392034106839A7F1F8AE46E0997B7D5380BC3C5A94723839F122DCB267C6E854
+Committed height 923914, code 0, activation height 923921.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
