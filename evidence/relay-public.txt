@@ -2796,3 +2796,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://hrinl-2606-54c1-1-14ed--4d3-43.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: BCDBCCF2921AA8CBB7FCDA894EA0F87A2C515E018FFDEF309C476E4B5CF1653B
+Committed height 925314, code 0, gas used 161867, activation height 925321.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
