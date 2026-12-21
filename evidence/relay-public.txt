@@ -2939,3 +2939,14 @@ namespace 201 token redacted
 write (201, version 1, value exact-probe)
 read (200, version 1, value exact)
 health (200, status ok)
+
+Endpoint refresh, Dec 21, 2026, Beta TestNet.
+Supplier endpoint: https://ciquv-104-29-194-191.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 3D3005D5338CC0887E197DB1EC9F16C8751B5C1C602B3B463BA40269C9C255DA
+Committed height 925945, code 0, gas used 161391, activation height 925961.
+identity (200, service_id agent-memory-store-v1)
+namespace 201 token redacted
+write (201, version 1, value exact-probe)
+read (200, version 1, value exact)
+health (200, status ok)
