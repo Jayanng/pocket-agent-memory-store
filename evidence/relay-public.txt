@@ -3133,3 +3133,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: 00E27519D13B8F938BE331AEB0B468ABB08D3F1CFC4294BE77441311BDA5AB74
 Committed height 927049, code 0, gas used 205185, activation height 927061.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 22, 2026, Beta TestNet.
+Supplier endpoint: https://mallc-2a04-4e41-20-60d5--c721-60d5.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 94A885510886C422EBD54A7947CD7C2B7DC99C4A76C3874DC1951918AE9A3D9D
+Committed height 927068, code 0, gas used 205229, activation height 927081.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
