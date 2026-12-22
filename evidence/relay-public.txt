@@ -3357,3 +3357,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: C449BBD5C88F6DEAEB3F3C5E5B2F24F763BB2A0FAD9B563F75CB5DC0001BD4FD
 Committed height 929100, code 0, activation height 929101.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 22, 2026, Beta TestNet.
+Supplier endpoint: https://yvswq-104-29-193-196.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 77D2E9C2F75388F560808F0E26276273153EEFD4FA3945DEF79A46AA0A7503C5
+Committed height 929119, code 0, gas used 204125, activation height 929121.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
