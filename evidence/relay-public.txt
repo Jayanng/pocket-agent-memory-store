@@ -3350,3 +3350,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: 4C98B5C269143E06DC0F15A58F60AA2522E7C16554010370522E0482B9FE9736
 Committed height 928982, code 0, gas used 161915, activation height 929001.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 22, 2026, Beta TestNet.
+Supplier endpoint: https://geoob-104-29-194-55.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: C449BBD5C88F6DEAEB3F3C5E5B2F24F763BB2A0FAD9B563F75CB5DC0001BD4FD
+Committed height 929100, code 0, activation height 929101.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
