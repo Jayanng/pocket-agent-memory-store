@@ -3140,3 +3140,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: 94A885510886C422EBD54A7947CD7C2B7DC99C4A76C3874DC1951918AE9A3D9D
 Committed height 927068, code 0, gas used 205229, activation height 927081.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 22, 2026, Beta TestNet.
+Supplier endpoint: https://ablpw-2606-54c1-1-230--501-7.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: BC5ABD4E9448F161C548B5A3EEFEA4434B881F506A1CB07D320690E5AFF9DDD5
+Committed height 927109, code 0, gas used 205025, activation height 927121.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
