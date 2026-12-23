@@ -3525,3 +3525,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: 4118FF333D629867B4D4B4A70CFCFA7FECAD15603245260F4C362312A6D31EC8
 Committed height 930645, code 0, gas used 204817, activation height 930661.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 23, 2026, Beta TestNet.
+Supplier endpoint: https://ndoid-87-81-233-71.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 9A54541D4C2FB4D3F02714CA083829BF6216BC04DD572E80DD2FD1FDA011D4E6
+Committed height 930678, code 0, gas used 204333, activation height 930681.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
