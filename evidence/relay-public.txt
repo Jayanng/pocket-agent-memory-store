@@ -3504,3 +3504,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: 9CF79C21E7290B98BC7666F3B911F5E480F01C330CD2E0E65FCE4FD6A573E4A2
 Committed height 930578, code 0, gas used 161375, activation height 930581.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 23, 2026, Beta TestNet.
+Supplier endpoint: https://ctgip-2606-54c1-1-daa--4d0-53.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 6A91CA86397FBA3949500AB0B659AD3963E00A5F42CA4F78E31821E288A44D5D
+Committed height 930599, code 0, gas used 204489, activation height 930601.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
