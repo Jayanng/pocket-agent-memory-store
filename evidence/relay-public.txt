@@ -3448,3 +3448,10 @@ External plain request: HTTP 400 invalid relay request.
 Supplier update tx: 5F5F0C4CD0A8BF25FB1FDFE20CC0536B7738711871A8210C08B6A2E537307037
 Committed height 929992, code 0, gas used 204297, activation height 930001.
 identity 200, namespace 201, write 201, read 200 exact, health 200.
+
+Endpoint refresh, Dec 23, 2026, Beta TestNet.
+Supplier endpoint: https://bbqdb-87-81-224-90.run.pinggy-free.link
+External plain request: HTTP 400 invalid relay request.
+Supplier update tx: 540DEE600C708F922F5333F39D389E3BADF7CA07430B7431597364B46F2FAA1D
+Committed height 930125, code 0, gas used 160735, activation height 930141.
+identity 200, namespace 201, write 201, read 200 exact, health 200.
